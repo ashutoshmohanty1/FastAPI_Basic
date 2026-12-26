@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Das",
+    "course": "React",
+    "marks": 82,
+    "city": "Bhubaneswar"
+  },
+  {
+    "id": 2,
+    "name": "Priya Sahu",
+    "course": "Node.js",
+    "marks": 91,
+    "city": "Cuttack"
+  },
+  {
+    "id": 3,
+    "name": "Rahul Behera",
+    "course": "MongoDB",
+    "marks": 74,
+    "city": "Jajpur"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Patra",
+    "course": "Python",
+    "marks": 88,
+    "city": "Puri"
+  },
+  {
+    "id": 5,
+    "name": "Vikash Nayak",
+    "course": "Java",
+    "marks": 67,
+    "city": "Balasore"
+  },
+  {
+    "id": 6,
+    "name": "Ananya Mishra",
+    "course": "FastAPI",
+    "marks": 95,
+    "city": "Sambalpur"
+  },
+  {
+    "id": 7,
+    "name": "Subham Rout",
+    "course": "AWS",
+    "marks": 79,
+    "city": "Rourkela"
+  },
+  {
+    "id": 8,
+    "name": "Pooja Jena",
+    "course": "MySQL",
+    "marks": 85,
+    "city": "Berhampur"
+  },
+  {
+    "id": 9,
+    "name": "Deepak Swain",
+    "course": "React",
+    "marks": 58,
+    "city": "Angul"
+  },
+  {
+    "id": 10,
+    "name": "Ritika Panda",
+    "course": "Python",
+    "marks": 93,
+    "city": "Bhadrak"
+  },
+  {
+    "id": 11,
+    "name": "Sourav Mallick",
+    "course": "Node.js",
+    "marks": 71,
+    "city": "Kendrapara"
+  },
+  {
+    "id": 12,
+    "name": "Lipsa Pradhan",
+    "course": "FastAPI",
+    "marks": 89,
+    "city": "Dhenkanal"
+  }
+]
