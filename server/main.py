@@ -106,6 +106,8 @@ def data_view():
 
     return data
 
+
+
 @app.get("/students")
 def students():
     return data_view()
