@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException, Path
 from model import user
+import json
 
 app = FastAPI()
 
@@ -94,3 +95,19 @@ def delete_user(user_id: int):
 
             return "User deleted successfully"
     raise HTTPException(status_code=404, details="User not found")
+
+# ---------------------------------------------------------------------- #
+
+# show student.json data
+
+def data_view():
+    with open('students.json', 'r') as f:
+        data = json.load(f)
+
+    return data
+
+@app.get("/students")
+def students():
+    return data_view()
+
+# ------------------------------------------------------------------------- #
