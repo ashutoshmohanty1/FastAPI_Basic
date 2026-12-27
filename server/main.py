@@ -1,4 +1,7 @@
 from fastapi import FastAPI, HTTPException, Path
+
+from pathlib import Path as FilePath
+from fastapi.responses import FileResponse
 from model import user
 import json
 
@@ -98,7 +101,7 @@ def delete_user(user_id: int):
 
 # ---------------------------------------------------------------------- #
 
-# show student.json data
+# show student.json data method 1
 
 def data_view():
     with open('students.json', 'r') as f:
@@ -111,5 +114,18 @@ def data_view():
 @app.get("/students")
 def students():
     return data_view()
+
+
+
+# method 2
+
+File_Path = FilePath("students.json")
+
+@app.get("/get-students")
+def get_students():
+    if not File_Path.is_file():
+        raise HTTPException(status_code=404, detail="File not Found")
+
+    return FileResponse(path=str(File_Path), media_type="application/json")
 
 # ------------------------------------------------------------------------- #
