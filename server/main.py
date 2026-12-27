@@ -101,7 +101,7 @@ def delete_user(user_id: int):
 
 # ---------------------------------------------------------------------- #
 
-# show student.json data method 1
+# show students.json data method 1
 
 def data_view():
     with open('students.json', 'r') as f:
@@ -129,3 +129,26 @@ def get_students():
     return FileResponse(path=str(File_Path), media_type="application/json")
 
 # ------------------------------------------------------------------------- #
+
+# show students.json data single student
+
+file = FilePath("students.json")
+
+@app.get("/get-student/{id}")
+def get_student(id: int):
+    if not file.is_file():
+        raise HTTPException(status_code=404, detail="file not found..")
+
+    with open(file, 'r') as f:
+        student_details = json.load(f)
+
+    for student in student_details:
+        if student.get("id") == id:
+            return student
+
+    raise HTTPException(status_code=404, detail="Student not found..")
+
+    
+    
+
+    
